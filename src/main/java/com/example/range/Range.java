@@ -14,7 +14,7 @@ public final class Range {
 
     /** True if value is inside the range, both ends included. */
     public boolean contains(int value) {
-        return value > low && value < high;
+        return value >= low && value <= high;
     }
 
     public int length() {
