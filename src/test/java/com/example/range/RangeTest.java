@@ -24,4 +24,9 @@ class RangeTest {
     void badRange() {
         assertThrows(IllegalArgumentException.class, () -> new Range(5, 0));
     }
+
+@Test
+void belowLow() {
+    assertFalse(new Range(0, 10).contains(-1));
+}
 }
