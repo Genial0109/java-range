@@ -7,3 +7,5 @@ A small library used by the internal tools team. The main code is in `src/main/j
 ```
 mvn -q test
 ```
+
+![logo](docs/logo.png)
