@@ -18,6 +18,6 @@ public final class Range {
     }
 
     public int length() {
-        return high - low;
+        return Math.subtractExact(high, low);
     }
 }
