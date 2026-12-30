@@ -12,9 +12,9 @@ public final class Range {
         this.high = high;
     }
 
-    /** True if value is inside the range, both ends included. */
-    public boolean contains(int value) {
-        return value > low && value < high;
+    /** True if candidate is inside the range, both ends included. */
+    public boolean contains(int candidate) {
+        return candidate > low && candidate < high;
     }
 
     public int length() {
